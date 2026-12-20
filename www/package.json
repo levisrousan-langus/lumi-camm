@@ -1,9 +1,0 @@
-{
-  "name": "lumi-camm",
-  "version": "1.0.0",
-  "dependencies": {
-    "@capacitor/core": "latest",
-    "@capacitor/android": "latest"
-  },
-  "devDependencies": { "@capacitor/cli": "latest" }
-}
